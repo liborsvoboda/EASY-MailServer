@@ -1,0 +1,13 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\bin\Debug\netstandard2.0\RtfPipe.deps.json
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\bin\Debug\netstandard2.0\RtfPipe.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\bin\Debug\netstandard2.0\RtfPipe.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.Interpreter.Strings.resources
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.Sys.Strings.resources
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.csproj.GenerateResource.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.AssemblyInfoInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.AssemblyInfo.cs
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\RtfPipe\obj\Debug\netstandard2.0\RtfPipe.pdb

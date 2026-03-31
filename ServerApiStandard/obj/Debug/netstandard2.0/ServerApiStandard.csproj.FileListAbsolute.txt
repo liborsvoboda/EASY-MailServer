@@ -1,0 +1,15 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\ServerApiStandard.deps.json
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\ServerApiStandard.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\ServerApiStandard.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\BouncyCastle.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\Luminet_NetStandard.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\Luminet_NetStandard.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\bin\Debug\netstandard2.0\BouncyCastle.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.AssemblyInfoInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.AssemblyInfo.cs
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerAp.1A037869.Up2Date
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerApiStandard\obj\Debug\netstandard2.0\ServerApiStandard.pdb

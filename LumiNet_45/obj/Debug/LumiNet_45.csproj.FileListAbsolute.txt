@@ -1,0 +1,6 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\LumiNet_45\bin\Debug\LumiNet_45.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\LumiNet_45\bin\Debug\LumiNet_45.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\LumiNet_45\obj\Debug\LumiNet_45.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\LumiNet_45\obj\Debug\LumiNet_45.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\LumiNet_45\obj\Debug\LumiNet_45.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\LumiNet_45\obj\Debug\LumiNet_45.pdb

@@ -1,0 +1,9 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\bin\Debug\UserAPI.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\bin\Debug\UserAPI.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\bin\Debug\LumiNet_45.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\bin\Debug\LumiNet_45.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\obj\Debug\UserAPI.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\obj\Debug\UserAPI.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\obj\Debug\UserAPI.csproj.Up2Date
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\obj\Debug\UserAPI.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\UserAPI\obj\Debug\UserAPI.pdb

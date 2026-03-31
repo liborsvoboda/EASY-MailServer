@@ -1,0 +1,10 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\bin\Debug\netstandard2.0\BracketPipe.deps.json
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\bin\Debug\netstandard2.0\BracketPipe.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\bin\Debug\netstandard2.0\BracketPipe.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.AssemblyInfoInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.AssemblyInfo.cs
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BracketPipe\obj\Debug\netstandard2.0\BracketPipe.pdb

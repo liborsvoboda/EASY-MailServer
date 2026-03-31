@@ -1,0 +1,10 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\bin\Debug\netstandard2.0\BouncyCastle.deps.json
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\bin\Debug\netstandard2.0\BouncyCastle.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\bin\Debug\netstandard2.0\BouncyCastle.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.AssemblyInfoInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.AssemblyInfo.cs
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\BouncyCastle\obj\Debug\netstandard2.0\BouncyCastle.pdb

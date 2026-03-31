@@ -1,0 +1,11 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\bin\Debug\ServerAPI.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\bin\Debug\ServerAPI.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\bin\Debug\LumiNet_45.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\bin\Debug\LumiNet_45.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\ServerAPI.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\LumiSoft.MailServer.wfrm_BuildInitString_base.resources
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\ServerAPI.csproj.GenerateResource.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\ServerAPI.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\ServerAPI.csproj.Up2Date
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\ServerAPI.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\ServerAPI\obj\Debug\ServerAPI.pdb

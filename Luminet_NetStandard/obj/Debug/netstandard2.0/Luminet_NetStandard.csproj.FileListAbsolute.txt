@@ -1,0 +1,13 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\bin\Debug\netstandard2.0\Luminet_NetStandard.deps.json
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\bin\Debug\netstandard2.0\Luminet_NetStandard.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\bin\Debug\netstandard2.0\Luminet_NetStandard.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\bin\Debug\netstandard2.0\BouncyCastle.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\bin\Debug\netstandard2.0\BouncyCastle.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.AssemblyInfoInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.AssemblyInfo.cs
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_.B8F74946.Up2Date
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Luminet_NetStandard\obj\Debug\netstandard2.0\Luminet_NetStandard.pdb

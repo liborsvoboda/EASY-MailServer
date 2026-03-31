@@ -1,0 +1,14 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\xml_API.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\xml_API.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\LumiNet_45.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\ServerAPI.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\System.Data.SQLite.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\LumiNet_45.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\ServerAPI.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\System.Data.SQLite.xml
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\bin\Debug\System.Data.SQLite.dll.config
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\obj\Debug\xml_API.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\obj\Debug\xml_API.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\obj\Debug\xml_API.csproj.Up2Date
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\obj\Debug\xml_API.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\xml_API\obj\Debug\xml_API.pdb

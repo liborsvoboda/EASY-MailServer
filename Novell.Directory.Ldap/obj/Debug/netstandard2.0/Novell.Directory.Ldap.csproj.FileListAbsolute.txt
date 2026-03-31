@@ -1,0 +1,10 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\bin\Debug\netstandard2.0\Novell.Directory.Ldap.deps.json
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\bin\Debug\netstandard2.0\Novell.Directory.Ldap.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\bin\Debug\netstandard2.0\Novell.Directory.Ldap.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.AssemblyInfoInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.AssemblyInfo.cs
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\Novell.Directory.Ldap\obj\Debug\netstandard2.0\Novell.Directory.Ldap.pdb

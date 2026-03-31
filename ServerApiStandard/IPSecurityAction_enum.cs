@@ -1,0 +1,23 @@
+
+namespace LumiSoft.MailServer
+{
+
+
+    /// <summary>
+    /// Specifiess IP security action.
+    /// </summary>
+    public enum IPSecurityAction_enum
+    {
+        /// <summary>
+        /// Allow access.
+        /// </summary>
+        Allow = 1,
+
+        /// <summary>
+        /// Deny access.
+        /// </summary>
+        Deny = 2,
+    }
+
+
+}

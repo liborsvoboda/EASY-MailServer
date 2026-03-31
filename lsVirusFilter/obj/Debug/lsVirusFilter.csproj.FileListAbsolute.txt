@@ -1,0 +1,14 @@
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\lsVirusFilter.exe.config
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\lsVirusFilter.exe
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\lsVirusFilter.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\LumiNet_45.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\ServerAPI.dll
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\LumiNet_45.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\bin\Debug\ServerAPI.pdb
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusFilter.csproj.AssemblyReference.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusFilter.Properties.Resources.resources
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusFilter.csproj.GenerateResource.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusFilter.csproj.CoreCompileInputs.cache
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusF.6CFEEC20.Up2Date
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusFilter.exe
+C:\Users\lsvoboda\Downloads\Lumisoft.Net.Core\lsVirusFilter\obj\Debug\lsVirusFilter.pdb
